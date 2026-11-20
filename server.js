@@ -109,9 +109,13 @@ Preferred cuisine: ${cuisine}.`;
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`FridgeChef is running at http://localhost:${PORT}`);
-  if (!ANTHROPIC_API_KEY) {
-    console.warn('⚠️  ANTHROPIC_API_KEY is not set. Copy .env.example to .env and add your key.');
-  }
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`FridgeChef is running at http://localhost:${PORT}`);
+    if (!ANTHROPIC_API_KEY) {
+      console.warn('⚠️  ANTHROPIC_API_KEY is not set. Copy .env.example to .env and add your key.');
+    }
+  });
+}
+
+module.exports = { app };
