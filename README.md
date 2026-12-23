@@ -82,3 +82,7 @@ git push -u origin main
 ```
 
 `.env` won't be pushed (it's in `.gitignore`) — that's correct, your key stays local only.
+
+---
+
+[Commit history](https://github.com/YUStulinu/FridgeChef/commits/main/) · [Contributors](https://github.com/YUStulinu/FridgeChef/graphs/contributors)
