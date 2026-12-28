@@ -86,3 +86,7 @@ git push -u origin main
 ---
 
 [Commit history](https://github.com/YUStulinu/FridgeChef/commits/main/) · [Contributors](https://github.com/YUStulinu/FridgeChef/graphs/contributors)
+
+## License
+
+MIT ([LICENSE](LICENSE)).
